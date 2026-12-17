@@ -1,6 +1,5 @@
 {
   "name": "dsh-dfy-mood",
-  "version": "0.1.1",
   "description": "DSH 版「大肥鱼心情」：五个情绪维度 + 惰性衰减 + 规则引擎 + 提示词注入（AstrBot astrbot_plugin_dfy_mood 的等价复刻）",
   "type": "module",
   "main": "index.js",
@@ -37,5 +36,6 @@
   },
   "bugs": {
     "url": "https://github.com/changjiang91/dsh-dfy-mood/issues"
-  }
+  },
+  "version": "0.1.2"
 }
